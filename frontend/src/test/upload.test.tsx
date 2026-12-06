@@ -99,6 +99,49 @@ describe("upload validation", () => {
     expect(screen.getByRole("button", { name: "Inspect board" })).toBeDisabled();
     expect(api.count("/inspections/", "POST")).toBe(0);
   });
+
+  it("disables Inspect board when no tested image is selected", () => {
+    signIn();
+    mockHealthAndHandler();
+    renderWithClient(<UploadForm onUploaded={vi.fn()} />);
+
+    expect(screen.getByRole("button", { name: "Inspect board" })).toBeDisabled();
+  });
+
+  it("rejects wrong Keras dimensions and mismatched reference dimensions via browser decoding", async () => {
+    signIn();
+    mockHealthAndHandler();
+    const originalCreateImageBitmap = globalThis.createImageBitmap;
+    vi.stubGlobal(
+      "createImageBitmap",
+      vi.fn(async (blob: Blob) => {
+        const name = (blob as File).name ?? "";
+        const size = name.includes("416") ? 416 : 640;
+        return { width: size, height: size, close: vi.fn() } as unknown as ImageBitmap;
+      }),
+    );
+
+    try {
+      renderWithClient(<UploadForm onUploaded={vi.fn()} />);
+
+      pickTested(jpgFile("wrong_416.jpg"));
+      expect(await screen.findByRole("alert")).toHaveTextContent(
+        "KerasCV requires a 640 × 640 JPEG tested image (selected image is 416 × 416 px).",
+      );
+      expect(screen.getByRole("button", { name: "Inspect board" })).toBeDisabled();
+
+      pickTested(jpgFile("valid_640.jpg"));
+      await waitFor(() => expect(screen.getByText("640 × 640 px")).toBeInTheDocument());
+
+      pickReference(jpgFile("ref_416.jpg"));
+      expect(await screen.findByRole("alert")).toHaveTextContent(
+        "Reference image (416 × 416 px) must match tested image dimensions (640 × 640 px)",
+      );
+      expect(screen.getByRole("button", { name: "Inspect board" })).toBeDisabled();
+    } finally {
+      vi.stubGlobal("createImageBitmap", originalCreateImageBitmap);
+    }
+  });
 });
 
 describe("multipart upload", () => {
@@ -175,5 +218,36 @@ describe("multipart upload", () => {
 
     expect(await screen.findByText("Connection interrupted during processing")).toBeInTheDocument();
     expect(api.count("/inspections/", "POST")).toBe(1);
+  });
+
+  it("passes failed inspection record to onFailedInspection on 503 model_unavailable", async () => {
+    signIn();
+    const failed = makeInspection({
+      id: 77,
+      detector_name: "ultralytics",
+      status: "failed",
+      error_code: "model_unavailable",
+      error_message: "PCB model unavailable: supply the trained Ultralytics best.pt checkpoint.",
+      detections: [],
+    });
+    mockHealthAndHandler(() =>
+      errorResponse(
+        503,
+        "model_unavailable",
+        "PCB model unavailable: supply the trained Ultralytics best.pt checkpoint.",
+        undefined,
+        failed,
+      ),
+    );
+    const onFailed = vi.fn();
+    renderWithClient(<UploadForm onUploaded={vi.fn()} onFailedInspection={onFailed} />);
+
+    fireEvent.click(screen.getByRole("radio", { name: /Ultralytics/ }));
+    pickTested(jpgFile());
+    fireEvent.click(screen.getByRole("button", { name: "Inspect board" }));
+
+    await waitFor(() =>
+      expect(onFailed).toHaveBeenCalledWith(expect.objectContaining({ id: 77, status: "failed" })),
+    );
   });
 });

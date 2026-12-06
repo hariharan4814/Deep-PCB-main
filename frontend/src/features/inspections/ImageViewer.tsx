@@ -391,7 +391,7 @@ export function ImageViewer({ inspection, detections, selectedId, onSelect }: Im
                         width={labelWidth}
                         height={labelHeight}
                         fill={color}
-                        pointerEvents="none"
+                        pointerEvents="all"
                       />
                       <text
                         x={labelX + fontSize * 0.5}

@@ -15,6 +15,68 @@ The model detects six PCB defect classes:
 
 ![Validation predictions](docs/images/validation_predictions.jpg)
 
+## Running the React + Django Application (Windows PowerShell)
+
+The React UI (`frontend/`) integrates directly with the Django REST backend (`backend/`) and the isolated KerasCV CPU detector (`experiments/keras_cpu/`, `models/pcb_yolov8_detector.keras`). Vite proxies `/api`, `/media`, and `/static` on the same origin (`http://127.0.0.1:8080`), preserving Django session cookies, CSRF protection, image URLs, and printable reports.
+
+### Working URLs
+
+- **React Application (Demo UI):** `http://127.0.0.1:8080/`
+- **Django Backend & Diagnostic Page:** `http://127.0.0.1:8000/` (`/admin/`, `/api/health/?detector=keras`)
+
+### One-Time Reviewer Account Setup
+
+Run from the repository root (`C:\Users\bsanj\Desktop\Deep-PCB-main`) and choose your own password when prompted:
+
+```powershell
+& .\backend\.venv\Scripts\python.exe backend\manage.py migrate
+& .\backend\.venv\Scripts\python.exe backend\manage.py createsuperuser --username reviewer
+```
+
+### Startup Commands (Two PowerShell Windows)
+
+**Window 1 — Start Django backend (from `C:\Users\bsanj\Desktop\Deep-PCB-main`):**
+
+```powershell
+& .\backend\.venv\Scripts\python.exe backend\manage.py runserver 127.0.0.1:8000 --noreload
+```
+
+**Window 2 — Start React frontend (from `C:\Users\bsanj\Desktop\Deep-PCB-main`):**
+
+```powershell
+Set-Location frontend; npm run dev
+```
+
+*(If `frontend\node_modules` has not been installed yet, run `npm install` in `frontend\` first. Verify `127.0.0.1:8000` is free before starting Django.)*
+
+### Example Local Environment Configuration
+
+`frontend/.env.example` (no credentials):
+
+```dotenv
+VITE_API_BASE_URL=/api
+VITE_BACKEND_ORIGIN=http://127.0.0.1:8000
+```
+
+Optional PowerShell backend environment overrides (placeholders only — leave unset for defaults):
+
+```powershell
+# Optional: custom SQLite path, media directory, or model paths
+$env:PCB_DB_PATH = '<path-to-sqlite-db>'
+$env:PCB_MEDIA_ROOT = '<path-to-media-dir>'
+$env:PCB_KERAS_MODEL_PATH = 'models\pcb_yolov8_detector.keras'
+$env:PCB_KERAS_PYTHON = 'experiments\keras_cpu\.venv\Scripts\python.exe'
+$env:PCB_KERAS_TIMEOUT = '180'
+$env:PCB_MODEL_PATH = '<path-to-ultralytics-best.pt>'
+
+# Only needed if accessing Django cross-origin instead of via the Vite proxy
+$env:PCB_CORS_ORIGINS = 'http://127.0.0.1:8080'
+$env:PCB_CSRF_TRUSTED_ORIGINS = 'http://127.0.0.1:8080'
+$env:DJANGO_SECRET_KEY = '<your-dev-or-prod-secret-key>'
+```
+
+See [backend/README.md](backend/README.md), [experiments/keras_cpu/README.md](experiments/keras_cpu/README.md), and [frontend/README.md](frontend/README.md) for detailed backend, KerasCV parity, and frontend documentation.
+
 ## Project Goal
 
 The goal of this project is to support automated PCB visual inspection. Instead of only classifying an image as normal or defective, the system localizes each defect with a bounding box and identifies its defect type.

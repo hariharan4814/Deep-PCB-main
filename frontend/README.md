@@ -1,83 +1,47 @@
-# PCB Inspector — frontend
+# PCB Inspector — Frontend
 
-Frontend for the PCB Fault Detection Dashboard. It talks directly to the existing Django REST
-backend: there is no second backend, no stand-in database and no mock data in the application.
+React + TanStack Start frontend for **AI-Based Visual Inspection and Defect Localization for Printed Circuit Boards**, integrated directly with the Django REST backend (`../backend/`).
 
-## 1. Configure the API address
+## Local Same-Origin Setup
 
-The frontend reads one setting, `VITE_API_BASE_URL`, from `.env`:
+`vite.config.ts` serves the app on `http://127.0.0.1:8080` and proxies `/api`, `/media`, and `/static` to Django at `http://127.0.0.1:8000` (with `changeOrigin: false` so host, CSRF, and media URLs stay same-origin).
 
-```
-VITE_API_BASE_URL=http://127.0.0.1:8000/api/v1
-```
+`.env` / `.env.example`:
 
-- `.env.example` holds the default. Copy it to `.env` (or `.env.local`) and edit the value.
-- A trailing slash is optional; URLs are normalised in `src/lib/api/config.ts`.
-- Restart the dev server after changing it. A production build bakes the value in at build time.
-- Never put passwords or tokens in this file. Tokens live only in browser memory.
-
-## 2. Run the frontend locally against Django
-
-1. Start the backend: `python manage.py runserver 127.0.0.1:8000`
-2. In this folder: `npm install` (or `bun install`), then `npm run dev`
-3. Open the address the dev server prints, for example `http://localhost:8080`
-4. Register an account, sign in, and upload a board photograph
-
-Tests: `npm test`. Mocked API responses exist only under `src/test/`.
-
-## 3. Allow the frontend origin in CORS
-
-The browser blocks API calls unless the backend lists the **exact** origin of the page
-(scheme + host + port, no trailing slash, no path). In the Django settings:
-
-```python
-CORS_ALLOWED_ORIGINS = [
-    "http://localhost:8080",     # local dev server, if you open it as localhost
-    "http://127.0.0.1:8080",     # a different origin from localhost: list it too if you use it
-    # "https://your-preview-or-published-address",  # hosted frontend, if used
-]
+```dotenv
+VITE_API_BASE_URL=/api
+VITE_BACKEND_ORIGIN=http://127.0.0.1:8000
 ```
 
-The API uses the `Authorization` header (no cookies), so `Authorization` and `Content-Type`
-must be allowed request headers. `django-cors-headers` allows both by default.
+## Run Locally Against Django
 
-If a request fails, the app shows the API address it tried and the origin that must be allowed.
+From the repository root (`C:\Users\bsanj\Desktop\Deep-PCB-main`):
 
-## 4. Why a hosted HTTPS frontend may need an HTTPS backend
+1. Create a reviewer account once (choose your own password):
+   ```powershell
+   & .\backend\.venv\Scripts\python.exe backend\manage.py createsuperuser --username reviewer
+   ```
+2. Start Django in PowerShell Window 1:
+   ```powershell
+   & .\backend\.venv\Scripts\python.exe backend\manage.py runserver 127.0.0.1:8000 --noreload
+   ```
+3. Start React in PowerShell Window 2:
+   ```powershell
+   Set-Location frontend; npm run dev
+   ```
+4. Open `http://127.0.0.1:8080/` and sign in with your Django reviewer credentials.
 
-A frontend opened from a hosted `https://` address runs in the visitor's browser, and browsers
-restrict what such a page may call:
+## Verification Scripts
 
-- **Mixed content** — an HTTPS page is generally not allowed to call a plain `http://` API.
-- **Local network access** — a public website calling `127.0.0.1` or a LAN address may be
-  blocked or need explicit permission, and it only ever reaches the machine the browser runs on.
-- **Other devices** — `127.0.0.1` means "this device", so it never reaches your laptop from a
-  phone or another computer.
+From `frontend/`:
 
-So for the hosted preview or a published site, give the backend a reachable `https://` address
-(a deployed server or an HTTPS tunnel to your laptop), set `VITE_API_BASE_URL` to it, and add the
-hosted frontend's origin to `CORS_ALLOWED_ORIGINS`. For a demonstration on one laptop, running
-both frontend and backend locally (section 2) is the simplest route.
+- `npm run typecheck` — TypeScript check (`tsc --noEmit`)
+- `npm test` — Vitest unit/component suite (mocked API responses live only under `src/test/`)
+- `npm run lint` — ESLint + Prettier check
+- `npm run build` — Production Vite + Nitro SSR/client build
 
-## How the code is organised
+## Key Architecture
 
-| Area                                                   | Location                                                |
-| ------------------------------------------------------ | ------------------------------------------------------- |
-| API configuration, client, token refresh, errors       | `src/lib/api/`                                          |
-| Inspection types, status and label utilities, geometry | `src/lib/inspections/`                                  |
-| Authentication provider, guards, forms                 | `src/features/auth/`                                    |
-| Upload, image viewer, detections, history table        | `src/features/inspections/`                             |
-| Layout and shared components                           | `src/components/layout/`, `src/components/common/`      |
-| Pages                                                  | `src/routes/` (signed-in pages under `_authenticated/`) |
-
-## Behaviour worth knowing
-
-- Access and refresh tokens are kept in memory only. Reloading the page or signing out ends the
-  session; sign-out is client-side because the backend has no logout endpoint.
-- An expired access token is refreshed once (concurrent requests share one refresh) and the
-  original request is retried once. If the refresh is rejected, the session ends.
-- Upload and analysis are separate requests. After a timeout or dropped connection during
-  analysis the app reads the inspection's saved status; it never re-runs automatically.
-- Protected images are fetched with the `Authorization` header and shown from Blob URLs, which
-  are revoked when replaced. Tokens are never placed in URLs.
-- The health indicator reflects `/health/` (API and database), not whether a model is loaded.
+- **Authentication & CSRF (`src/lib/api/`):** Uses Django session cookies (`credentials: "include"`), `/api/session/` bootstrap and refresh restoration, rotated `X-CSRFToken` from `/api/session/login/`, and `/api/session/logout/`.
+- **Detector Selection & Upload (`src/features/inspections/UploadForm.tsx`):** Defaults to `keras` (`KerasCV`, 640 × 640 JPEG), displays live availability for both `keras` and `ultralytics`, attaches optional aligned `reference_image` and `batch_id`, and sends exact file bytes via `FormData` without resizing or auto-retrying timeouts.
+- **Overlay, Paired Zoom & Review (`src/features/inspections/`):** Renders native-pixel `[x_min, y_min, x_max, y_max]` SVG boxes over `display_image_url`, synchronizes box/table selection, crops tested and aligned-reference regions on `<canvas>`, submits `confirmed`/`rejected`/`corrected` reviews with comments while preserving original predictions, and links to Django's authenticated `/api/inspections/{id}/report/`.
