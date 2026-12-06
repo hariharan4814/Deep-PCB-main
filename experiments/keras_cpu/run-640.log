@@ -1,0 +1,8 @@
+Loaded YOLOV8Detector in 2.839 seconds
+Traceback (most recent call last):
+  File "C:\Users\bsanj\Desktop\Deep-PCB-main\experiments\keras_cpu\diagnose.py", line 242, in main
+    run(args, report)
+  File "C:\Users\bsanj\Desktop\Deep-PCB-main\experiments\keras_cpu\diagnose.py", line 178, in run
+    transformed = np.asarray(sample["bounding_boxes"]["boxes"])[0,0].tolist()
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+IndexError: too many indices for array: array is 0-dimensional, but 2 were indexed

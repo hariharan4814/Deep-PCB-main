@@ -1,0 +1,2 @@
+{% extends 'base.html' %}{% block content %}<section class="card login"><h1>Reviewer login</h1><p>Use the account created with Django's <code>createsuperuser</code> command.</p>
+<form method="post">{% csrf_token %}{{ form.as_p }}<input type="hidden" name="next" value="{{ next }}"><button class="primary">Log in</button></form></section>{% endblock %}

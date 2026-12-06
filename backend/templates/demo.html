@@ -1,0 +1,22 @@
+{% extends 'base.html' %}{% load static %}{% block content %}
+<div class="intro"><div><p class="eyebrow">LOCAL CPU INSPECTION</p><h1>Inspect. Compare. Review.</h1><p>Original model findings and inspector decisions, kept separately.</p></div><a href="/api/health/">API health ↗</a></div>
+<div id="health" class="notice" role="status">Checking PCB detector…</div>
+<div id="message" class="notice" role="alert" hidden></div>
+{% if not user.is_authenticated %}<p class="notice">Log in to upload images and view inspection history. <a href="/accounts/login/">Reviewer login →</a></p>{% endif %}
+<div class="workspace"><section class="card"><h2>New inspection</h2><form id="upload-form">
+<label>Detector<select name="detector" id="detector"><option value="ultralytics">Ultralytics (requires PCB .pt weights)</option><option value="keras">KerasCV (verified local .keras model)</option></select></label>
+<p class="hint">KerasCV currently accepts 640 × 640 JPEG tested images. Its settings are independent of Ultralytics.</p>
+<label>Tested board image<input type="file" name="image" required accept="image/jpeg,image/png"></label>
+<label>Aligned reference image <small>optional</small><input type="file" name="reference_image" accept="image/jpeg,image/png"></label>
+<label>Board / batch identifier <small>optional</small><input name="batch_id" maxlength="120" placeholder="e.g. Batch A-104"></label>
+<p class="hint">JPEG or PNG · 10 MiB per image · 8 million pixels. Reference and tested images must have equal dimensions and already be aligned. The reference is for display only.</p>
+<button class="primary" id="inspect-button" {% if not user.is_authenticated %}disabled{% endif %}>Inspect board</button></form></section>
+<section class="card"><h2>Inspection history</h2><form id="filter-form" class="inline"><input name="batch_id" aria-label="Filter batch identifier" placeholder="Exact batch identifier"><button>Filter</button></form><div id="history">{% if not user.is_authenticated %}Login required.{% endif %}</div><div class="inline"><button id="previous" disabled>Previous</button><button id="next" disabled>Next</button></div></section></div>
+<section id="result" class="card" hidden><div class="section-heading"><h2 id="inspection-title"></h2><a id="report-link" target="_blank" rel="noopener">Printable report ↗</a></div><p id="inspection-meta"></p>
+<div class="viewer"><img id="tested" alt="Tested PCB image in detector orientation"><svg id="overlay" aria-label="Detected defect boxes" preserveAspectRatio="none"></svg></div>
+<p class="hint">Click a box or a table row to inspect that region. Origin: top-left of the original tested image. Display follows the detector's native orientation.</p>
+<div class="table-wrap"><table><thead><tr><th>Finding</th><th>Original class</th><th>Confidence</th><th>Native box (xyxy)</th><th>Review</th></tr></thead><tbody id="detections"></tbody></table></div>
+<p id="empty-result" hidden>No defects detected at the fixed model settings.</p>
+<div id="detail" hidden><h3 id="selected-title"></h3><div class="zooms"><figure><figcaption>Tested image — selected region</figcaption><canvas id="test-zoom"></canvas></figure><figure><figcaption>Reference image — same region</figcaption><canvas id="reference-zoom"></canvas><p id="no-reference">No aligned reference supplied.</p></figure></div>
+<form id="review-form" class="review-form"><label>Decision<select name="decision"><option value="confirmed">Confirm</option><option value="rejected">Reject</option><option value="corrected">Correct class</option></select></label><label>Corrected class<select name="corrected_class_id" disabled></select></label><label>Comment <small>optional</small><input name="comment" maxlength="2000"></label><button class="primary">Save review</button></form><div id="review-log"></div></div>
+</section>{% endblock %}{% block scripts %}<script type="module" src="{% static 'demo.js' %}?v=3"></script>{% endblock %}

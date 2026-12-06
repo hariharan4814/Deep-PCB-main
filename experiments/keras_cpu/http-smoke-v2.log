@@ -1,0 +1,8 @@
+127.0.0.1 - - [06/Dec/2026 19:16:54] "GET /api/session/ HTTP/1.1" 200 141
+127.0.0.1 - - [06/Dec/2026 19:16:54] "POST /api/session/login/ HTTP/1.1" 200 127
+127.0.0.1 - - [06/Dec/2026 19:17:07] "POST /api/inspections/ HTTP/1.1" 201 3763
+127.0.0.1 - - [06/Dec/2026 19:17:07] "POST /api/detections/1/reviews/ HTTP/1.1" 201 632
+127.0.0.1 - - [06/Dec/2026 19:17:07] "GET /api/inspections/1/ HTTP/1.1" 200 4149
+127.0.0.1 - - [06/Dec/2026 19:17:07] "GET /api/inspections/?batch_id=real-http-smoke HTTP/1.1" 200 4204
+127.0.0.1 - - [06/Dec/2026 19:17:08] "GET /api/inspections/1/report/ HTTP/1.1" 200 4617
+passed real HTTP workflow; annotated image: experiments\keras_cpu\http-smoke-v2\20085291-api-comparison.png

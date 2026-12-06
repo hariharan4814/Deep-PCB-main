@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/tangsanli5201/DeepPCB",
+  "commit": "08e98c4db5922613fb97176eb3d6497d48260cb1",
+  "purpose": "integration smoke samples, not dataset-level evaluation",
+  "files": [
+    {
+      "file": "DeepPCB-LICENSE",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/LICENSE",
+      "size": 1070,
+      "sha256": "e3f8bb38535cbb3a497255c13664de9a2dc4fbbd61a950cc6941be7d6b1afe71"
+    },
+    {
+      "file": "source-test-split.txt",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/test.txt",
+      "size": 31999,
+      "sha256": "c3417f4beca9d606ea4cff54d501f57442c5384705ca4c4d67f90d0afece10aa"
+    },
+    {
+      "file": "20085291_test.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085291_test.jpg",
+      "size": 48314,
+      "sha256": "df2796eb4fb667978f28912984f93d2889ab71bf9d9e2953cb8e43ae7a5da6a9"
+    },
+    {
+      "file": "20085291_temp.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085291_temp.jpg",
+      "size": 76177,
+      "sha256": "0acdddf289242ff9f3dc51f4dbdd01d30adf82213b738ade760c68401ac6695d"
+    },
+    {
+      "file": "20085291.txt",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085_not/20085291.txt",
+      "size": 158,
+      "sha256": "443ccefe7c6dffec6fd0c83e5becfd90f1ae96bb204080b76c42713ad7954d09"
+    },
+    {
+      "file": "20085292_test.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085292_test.jpg",
+      "size": 66424,
+      "sha256": "af1714b88e4b510ddae78bf9edd1e8736322483a20f4d7f7ed0f4dd7a8d88b8a"
+    },
+    {
+      "file": "20085292_temp.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085292_temp.jpg",
+      "size": 113711,
+      "sha256": "0dce9f6968659a885da141a352428a423b238f41a05d1bdf971309f212e603f0"
+    },
+    {
+      "file": "20085292.txt",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085_not/20085292.txt",
+      "size": 124,
+      "sha256": "02151c4c3df2194aed741345d0ac12818b5f4a0f81e5f001583de03ac656ef84"
+    },
+    {
+      "file": "20085293_test.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085293_test.jpg",
+      "size": 28792,
+      "sha256": "058e2a43647cc3dadbc5a8b733a9546c1d35067720af4691ed4b9a45381a4462"
+    },
+    {
+      "file": "20085293_temp.jpg",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085/20085293_temp.jpg",
+      "size": 46372,
+      "sha256": "dba9a2db31bd8929b2f231cfbeca57a605a7419f55cb787ac1a9ecc34bdd2fc3"
+    },
+    {
+      "file": "20085293.txt",
+      "source": "https://raw.githubusercontent.com/tangsanli5201/DeepPCB/08e98c4db5922613fb97176eb3d6497d48260cb1/PCBData/group20085/20085_not/20085293.txt",
+      "size": 124,
+      "sha256": "83b7acc6cc8f6b4f35f87ad3c63ddd163ded427da27c67537f2f846645a93e00"
+    }
+  ]
+}

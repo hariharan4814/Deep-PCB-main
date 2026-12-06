@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "baseline_sha256": "8bef5c31e92a677ee5da52255f378ca3d4a74fe4e81bf16cbcb1134dbaac4cec",
+  "box_atol_px": 0.0001,
+  "confidence_atol": 1e-06,
+  "matching": "one-to-one highest remaining IoU within class",
+  "results": [],
+  "reason": "No real-model baseline available; parity was not run."
+}

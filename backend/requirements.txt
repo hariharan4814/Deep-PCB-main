@@ -1,0 +1,10 @@
+# Windows Python 3.12. Install CPU torch wheels first (see README).
+Django==5.2.20
+djangorestframework==3.16.1
+django-cors-headers==4.9.0
+Pillow==12.1.0
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+ultralytics==8.3.40
+numpy==1.26.4
+opencv-python==4.11.0.86

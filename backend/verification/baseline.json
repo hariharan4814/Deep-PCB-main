@@ -1,0 +1,60 @@
+{
+  "status": "blocked",
+  "created_at": "2026-12-05T15:49:34.908690+00:00",
+  "environment": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "ultralytics": "8.4.227",
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "Pillow": "12.1.0",
+    "numpy": "1.26.4"
+  },
+  "original_app_sha256": "afb4b401059c0a80310ea6bcaec8152661cce1e47a1465efe6b17947d79812c3",
+  "settings": {
+    "confidence": 0.25,
+    "iou": 0.7,
+    "image_size": 416,
+    "device": "cpu"
+  },
+  "input": "Image.open(BytesIO(exact_upload_bytes)).convert('RGB'); no EXIF transpose",
+  "dashboard_classes_unverified": {
+    "0": "open",
+    "1": "short",
+    "2": "mousebite",
+    "3": "spur",
+    "4": "copper",
+    "5": "pin-hole"
+  },
+  "model": null,
+  "images": [
+    {
+      "path": "backend/samples/20085291_test.jpg",
+      "sha256": "df2796eb4fb667978f28912984f93d2889ab71bf9d9e2953cb8e43ae7a5da6a9",
+      "width": 640,
+      "height": 640,
+      "label_boxes": 9,
+      "reference_path": "backend/samples/20085291_temp.jpg",
+      "detections": null
+    },
+    {
+      "path": "backend/samples/20085292_test.jpg",
+      "sha256": "af1714b88e4b510ddae78bf9edd1e8736322483a20f4d7f7ed0f4dd7a8d88b8a",
+      "width": 640,
+      "height": 640,
+      "label_boxes": 7,
+      "reference_path": "backend/samples/20085292_temp.jpg",
+      "detections": null
+    },
+    {
+      "path": "backend/samples/20085293_test.jpg",
+      "sha256": "058e2a43647cc3dadbc5a8b733a9546c1d35067720af4691ed4b9a45381a4462",
+      "width": 640,
+      "height": 640,
+      "label_boxes": 7,
+      "reference_path": "backend/samples/20085293_temp.jpg",
+      "detections": null
+    }
+  ],
+  "reason": "PCB-trained Ultralytics .pt weights missing. KerasCV archive is not the dashboard checkpoint."
+}

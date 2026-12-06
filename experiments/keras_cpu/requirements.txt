@@ -1,0 +1,9 @@
+# Separate diagnostic environment; never install into backend/.venv.
+tensorflow-cpu==2.20.0
+keras==3.14.0
+keras-cv==0.9.0
+numpy==1.26.4
+Pillow==12.1.0
+opencv-python-headless==4.11.0.86
+# TensorFlow 2.20's generated protocol buffers predate protobuf 7.
+protobuf>=5.28.3,<7

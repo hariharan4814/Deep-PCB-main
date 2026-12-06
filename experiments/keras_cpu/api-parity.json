@@ -1,0 +1,1529 @@
+{
+  "status": "passed",
+  "baseline_sha256": "d164d628695b84f666a6a8cbb16c708425fb63d9cf90e75fbe86895c4cab5f9f",
+  "box_atol_px": 0.0001,
+  "confidence_atol": 1e-06,
+  "matching": "one-to-one highest overlap within class",
+  "results": [
+    {
+      "image": "20085291_test.jpg",
+      "with_reference": false,
+      "comparison": {
+        "passed": true,
+        "count": 8,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 7,
+            "api_index": 7,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 1,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/5fa02ec1a2a6490fa9b8e75f17376408.jpg",
+        "reference_image_url": null,
+        "display_image_url": "http://testserver/media/inspections/98a4db48070844bf8258cbaa2403dbfc.png",
+        "reference_display_image_url": null,
+        "width": 640,
+        "height": 640,
+        "image_sha256": "df2796eb4fb667978f28912984f93d2889ab71bf9d9e2953cb8e43ae7a5da6a9",
+        "reference_sha256": "",
+        "created_at": "2026-12-06T19:14:31.671396+05:30",
+        "updated_at": "2026-12-06T19:14:37.523041+05:30",
+        "completed_at": "2026-12-06T19:14:37.523041+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 5.441529599997011
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 1,
+            "class_id": 4,
+            "class_name": "copper",
+            "confidence": 0.9389660358428955,
+            "bbox_xyxy": [
+              341.10589599609375,
+              236.30665588378906,
+              370.0982666015625,
+              266.82135009765625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 2,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.9203835129737854,
+            "bbox_xyxy": [
+              199.46893310546875,
+              266.69580078125,
+              252.39974975585938,
+              293.2229309082031
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 3,
+            "class_id": 5,
+            "class_name": "pin-hole",
+            "confidence": 0.8942846059799194,
+            "bbox_xyxy": [
+              260.19769287109375,
+              165.0760955810547,
+              289.9752197265625,
+              191.8424072265625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 4,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.7875461578369141,
+            "bbox_xyxy": [
+              261.4175109863281,
+              63.70223617553711,
+              297.379150390625,
+              90.38041687011719
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 5,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.7499811053276062,
+            "bbox_xyxy": [
+              296.8711242675781,
+              351.2690124511719,
+              322.9549865722656,
+              375.12213134765625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 6,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.747445821762085,
+            "bbox_xyxy": [
+              419.2589111328125,
+              333.87261962890625,
+              447.25445556640625,
+              360.76806640625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 7,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.6816133856773376,
+            "bbox_xyxy": [
+              403.9364013671875,
+              55.25559997558594,
+              438.7799377441406,
+              85.53900146484375
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 8,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.6566615104675293,
+            "bbox_xyxy": [
+              139.93702697753906,
+              327.2806396484375,
+              165.8064727783203,
+              355.4704284667969
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    },
+    {
+      "image": "20085291_test.jpg",
+      "with_reference": true,
+      "comparison": {
+        "passed": true,
+        "count": 8,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 7,
+            "api_index": 7,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 2,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/9563fef3de144516ade187acd0c953e1.jpg",
+        "reference_image_url": "http://testserver/media/inspections/7f4fb4d620314f908b07ed598e1b331a.jpg",
+        "display_image_url": "http://testserver/media/inspections/20fc95c1da974bd3b8bdb98c95a0316d.png",
+        "reference_display_image_url": "http://testserver/media/inspections/6193ef8d7f6c44b1af68ba04ed5d9dd0.png",
+        "width": 640,
+        "height": 640,
+        "image_sha256": "df2796eb4fb667978f28912984f93d2889ab71bf9d9e2953cb8e43ae7a5da6a9",
+        "reference_sha256": "0acdddf289242ff9f3dc51f4dbdd01d30adf82213b738ade760c68401ac6695d",
+        "created_at": "2026-12-06T19:14:37.765276+05:30",
+        "updated_at": "2026-12-06T19:14:38.439208+05:30",
+        "completed_at": "2026-12-06T19:14:38.439208+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 0.6308831999995164
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 9,
+            "class_id": 4,
+            "class_name": "copper",
+            "confidence": 0.9389660358428955,
+            "bbox_xyxy": [
+              341.10589599609375,
+              236.30665588378906,
+              370.0982666015625,
+              266.82135009765625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 10,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.9203835129737854,
+            "bbox_xyxy": [
+              199.46893310546875,
+              266.69580078125,
+              252.39974975585938,
+              293.2229309082031
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 11,
+            "class_id": 5,
+            "class_name": "pin-hole",
+            "confidence": 0.8942846059799194,
+            "bbox_xyxy": [
+              260.19769287109375,
+              165.0760955810547,
+              289.9752197265625,
+              191.8424072265625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 12,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.7875461578369141,
+            "bbox_xyxy": [
+              261.4175109863281,
+              63.70223617553711,
+              297.379150390625,
+              90.38041687011719
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 13,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.7499811053276062,
+            "bbox_xyxy": [
+              296.8711242675781,
+              351.2690124511719,
+              322.9549865722656,
+              375.12213134765625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 14,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.747445821762085,
+            "bbox_xyxy": [
+              419.2589111328125,
+              333.87261962890625,
+              447.25445556640625,
+              360.76806640625
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 15,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.6816133856773376,
+            "bbox_xyxy": [
+              403.9364013671875,
+              55.25559997558594,
+              438.7799377441406,
+              85.53900146484375
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 16,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.6566615104675293,
+            "bbox_xyxy": [
+              139.93702697753906,
+              327.2806396484375,
+              165.8064727783203,
+              355.4704284667969
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    },
+    {
+      "image": "20085292_test.jpg",
+      "with_reference": false,
+      "comparison": {
+        "passed": true,
+        "count": 7,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 3,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/dc7c8a0c27b84c55a665973696dd6f70.jpg",
+        "reference_image_url": null,
+        "display_image_url": "http://testserver/media/inspections/c96e784a5273448f92cbdf03566fab11.png",
+        "reference_display_image_url": null,
+        "width": 640,
+        "height": 640,
+        "image_sha256": "af1714b88e4b510ddae78bf9edd1e8736322483a20f4d7f7ed0f4dd7a8d88b8a",
+        "reference_sha256": "",
+        "created_at": "2026-12-06T19:14:38.520582+05:30",
+        "updated_at": "2026-12-06T19:14:39.188527+05:30",
+        "completed_at": "2026-12-06T19:14:39.188527+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 0.6203053999997792
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 17,
+            "class_id": 4,
+            "class_name": "copper",
+            "confidence": 0.9557101726531982,
+            "bbox_xyxy": [
+              302.5830383300781,
+              221.93017578125,
+              335.03302001953125,
+              253.7790985107422
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 18,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8684842586517334,
+            "bbox_xyxy": [
+              524.3953857421875,
+              329.0635070800781,
+              549.9632568359375,
+              353.1327209472656
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 19,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.8669139742851257,
+            "bbox_xyxy": [
+              287.2897033691406,
+              178.6141357421875,
+              322.59521484375,
+              208.3604736328125
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 20,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.8414207696914673,
+            "bbox_xyxy": [
+              459.37713623046875,
+              125.07698059082031,
+              514.2259521484375,
+              149.52687072753906
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 21,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8403280377388,
+            "bbox_xyxy": [
+              296.8919677734375,
+              21.382144927978516,
+              323.34930419921875,
+              45.7447395324707
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 22,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.7366758584976196,
+            "bbox_xyxy": [
+              407.6456298828125,
+              385.4289245605469,
+              439.0942687988281,
+              413.3643798828125
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 23,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.6090888381004333,
+            "bbox_xyxy": [
+              197.71726989746094,
+              182.50062561035156,
+              226.94625854492188,
+              211.44410705566406
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    },
+    {
+      "image": "20085292_test.jpg",
+      "with_reference": true,
+      "comparison": {
+        "passed": true,
+        "count": 7,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 4,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/dc26aae1239c4e57a77dff1cfeeabe1a.jpg",
+        "reference_image_url": "http://testserver/media/inspections/a4f8899278864c25bca8be5f80f708db.jpg",
+        "display_image_url": "http://testserver/media/inspections/dc4ed5c84dea4e4a96a6f165d84932d8.png",
+        "reference_display_image_url": "http://testserver/media/inspections/dd6f54c44d974c6fa3ddde028f96e9d1.png",
+        "width": 640,
+        "height": 640,
+        "image_sha256": "af1714b88e4b510ddae78bf9edd1e8736322483a20f4d7f7ed0f4dd7a8d88b8a",
+        "reference_sha256": "0dce9f6968659a885da141a352428a423b238f41a05d1bdf971309f212e603f0",
+        "created_at": "2026-12-06T19:14:39.290061+05:30",
+        "updated_at": "2026-12-06T19:14:39.982265+05:30",
+        "completed_at": "2026-12-06T19:14:39.982265+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 0.6481722999997146
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 24,
+            "class_id": 4,
+            "class_name": "copper",
+            "confidence": 0.9557101726531982,
+            "bbox_xyxy": [
+              302.5830383300781,
+              221.93017578125,
+              335.03302001953125,
+              253.7790985107422
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 25,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8684842586517334,
+            "bbox_xyxy": [
+              524.3953857421875,
+              329.0635070800781,
+              549.9632568359375,
+              353.1327209472656
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 26,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.8669139742851257,
+            "bbox_xyxy": [
+              287.2897033691406,
+              178.6141357421875,
+              322.59521484375,
+              208.3604736328125
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 27,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.8414207696914673,
+            "bbox_xyxy": [
+              459.37713623046875,
+              125.07698059082031,
+              514.2259521484375,
+              149.52687072753906
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 28,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8403280377388,
+            "bbox_xyxy": [
+              296.8919677734375,
+              21.382144927978516,
+              323.34930419921875,
+              45.7447395324707
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 29,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.7366758584976196,
+            "bbox_xyxy": [
+              407.6456298828125,
+              385.4289245605469,
+              439.0942687988281,
+              413.3643798828125
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 30,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.6090888381004333,
+            "bbox_xyxy": [
+              197.71726989746094,
+              182.50062561035156,
+              226.94625854492188,
+              211.44410705566406
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    },
+    {
+      "image": "20085293_test.jpg",
+      "with_reference": false,
+      "comparison": {
+        "passed": true,
+        "count": 7,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 5,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/46815d94b45747f69bd1cac0b8919093.jpg",
+        "reference_image_url": null,
+        "display_image_url": "http://testserver/media/inspections/c93e74c285034fe2aee06d6d6ebc6843.png",
+        "reference_display_image_url": null,
+        "width": 640,
+        "height": 640,
+        "image_sha256": "058e2a43647cc3dadbc5a8b733a9546c1d35067720af4691ed4b9a45381a4462",
+        "reference_sha256": "",
+        "created_at": "2026-12-06T19:14:40.062387+05:30",
+        "updated_at": "2026-12-06T19:14:40.765080+05:30",
+        "completed_at": "2026-12-06T19:14:40.765080+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 0.6610497000001487
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 31,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8917407989501953,
+            "bbox_xyxy": [
+              240.38558959960938,
+              498.85357666015625,
+              269.5856628417969,
+              525.2235717773438
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 32,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.8542978167533875,
+            "bbox_xyxy": [
+              154.62435913085938,
+              150.30120849609375,
+              200.10345458984375,
+              182.77877807617188
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 33,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.8095226287841797,
+            "bbox_xyxy": [
+              360.3258056640625,
+              252.3993682861328,
+              420.50164794921875,
+              276.5708923339844
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 34,
+            "class_id": 5,
+            "class_name": "pin-hole",
+            "confidence": 0.71596759557724,
+            "bbox_xyxy": [
+              80.88870239257812,
+              267.1209716796875,
+              108.86959075927734,
+              292.502685546875
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 35,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.4322216212749481,
+            "bbox_xyxy": [
+              286.48736572265625,
+              145.97450256347656,
+              315.7103271484375,
+              173.5335235595703
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 36,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.3017275333404541,
+            "bbox_xyxy": [
+              72.0644302368164,
+              417.1621398925781,
+              102.15943908691406,
+              476.7225646972656
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 37,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.2751957178115845,
+            "bbox_xyxy": [
+              157.13218688964844,
+              451.31536865234375,
+              197.85379028320312,
+              527.6259155273438
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    },
+    {
+      "image": "20085293_test.jpg",
+      "with_reference": true,
+      "comparison": {
+        "passed": true,
+        "count": 7,
+        "max_box_abs_px": 0.0,
+        "max_confidence_abs": 0.0,
+        "matches": [
+          {
+            "baseline_index": 6,
+            "api_index": 6,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 5,
+            "api_index": 5,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 4,
+            "api_index": 4,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 3,
+            "api_index": 3,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 2,
+            "api_index": 2,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 1,
+            "api_index": 1,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          },
+          {
+            "baseline_index": 0,
+            "api_index": 0,
+            "iou": 1.0,
+            "box_max_abs": 0.0,
+            "confidence_abs": 0.0
+          }
+        ]
+      },
+      "api_response": {
+        "id": 6,
+        "batch_id": "real-keras-parity",
+        "detector_name": "keras",
+        "status": "completed",
+        "image_url": "http://testserver/media/inspections/cd04b767bee94a4b8faec8499f57142a.jpg",
+        "reference_image_url": "http://testserver/media/inspections/353e4bf53a4a4ecd9aab353c6f5071cb.jpg",
+        "display_image_url": "http://testserver/media/inspections/dc61959a6d1a496bb0b4b2a97b1c763a.png",
+        "reference_display_image_url": "http://testserver/media/inspections/5ff56c9e6c944e3a947fb2ed9e0d79a2.png",
+        "width": 640,
+        "height": 640,
+        "image_sha256": "058e2a43647cc3dadbc5a8b733a9546c1d35067720af4691ed4b9a45381a4462",
+        "reference_sha256": "dba9a2db31bd8929b2f231cfbeca57a605a7419f55cb787ac1a9ecc34bdd2fc3",
+        "created_at": "2026-12-06T19:14:40.852676+05:30",
+        "updated_at": "2026-12-06T19:14:41.530842+05:30",
+        "completed_at": "2026-12-06T19:14:41.530842+05:30",
+        "model_info": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317,
+          "inference_seconds": 0.6339267999974254
+        },
+        "error_code": "",
+        "error_message": "",
+        "detections": [
+          {
+            "id": 38,
+            "class_id": 2,
+            "class_name": "mousebite",
+            "confidence": 0.8917407989501953,
+            "bbox_xyxy": [
+              240.38558959960938,
+              498.85357666015625,
+              269.5856628417969,
+              525.2235717773438
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 39,
+            "class_id": 0,
+            "class_name": "open",
+            "confidence": 0.8542978167533875,
+            "bbox_xyxy": [
+              154.62435913085938,
+              150.30120849609375,
+              200.10345458984375,
+              182.77877807617188
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 40,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.8095226287841797,
+            "bbox_xyxy": [
+              360.3258056640625,
+              252.3993682861328,
+              420.50164794921875,
+              276.5708923339844
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 41,
+            "class_id": 5,
+            "class_name": "pin-hole",
+            "confidence": 0.71596759557724,
+            "bbox_xyxy": [
+              80.88870239257812,
+              267.1209716796875,
+              108.86959075927734,
+              292.502685546875
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 42,
+            "class_id": 3,
+            "class_name": "spur",
+            "confidence": 0.4322216212749481,
+            "bbox_xyxy": [
+              286.48736572265625,
+              145.97450256347656,
+              315.7103271484375,
+              173.5335235595703
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 43,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.3017275333404541,
+            "bbox_xyxy": [
+              72.0644302368164,
+              417.1621398925781,
+              102.15943908691406,
+              476.7225646972656
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          },
+          {
+            "id": 44,
+            "class_id": 1,
+            "class_name": "short",
+            "confidence": 0.2751957178115845,
+            "bbox_xyxy": [
+              157.13218688964844,
+              451.31536865234375,
+              197.85379028320312,
+              527.6259155273438
+            ],
+            "review_status": "pending",
+            "latest_review": null,
+            "reviews": []
+          }
+        ]
+      }
+    }
+  ],
+  "health": {
+    "data": {
+      "backend": "ok",
+      "selected_detector": "keras",
+      "detector": {
+        "available": true,
+        "state": "ready",
+        "model": {
+          "detector": "keras",
+          "filename": "pcb_yolov8_detector.keras",
+          "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+          "size_bytes": 41886442,
+          "classes": {
+            "0": "open",
+            "1": "short",
+            "2": "mousebite",
+            "3": "spur",
+            "4": "copper",
+            "5": "pin-hole"
+          },
+          "class_mapping_source": "scripts/dataset_config.py + scripts/train.py (annotation ID minus one; names not embedded in archive)",
+          "environment": {
+            "python": "3.12.0",
+            "tensorflow-cpu": "2.20.0",
+            "keras": "3.14.0",
+            "keras-cv": "0.9.0",
+            "numpy": "1.26.4"
+          },
+          "settings": {
+            "device": "cpu",
+            "imgsz": 640,
+            "conf": 0.2,
+            "iou": 0.7,
+            "max_detections": 100
+          },
+          "decoder": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "input": "640x640 JPEG; tf.image.decode_jpeg RGB; float32 0..255; original JitteredResize scale=1; no EXIF transpose; internal 1/255 rescaling",
+          "model_load_seconds": 2.0669645000016317
+        }
+      }
+    },
+    "error": null
+  },
+  "review_reopen_report": "passed"
+}

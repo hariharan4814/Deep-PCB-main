@@ -1,0 +1,6925 @@
+{
+  "status": "inference_completed",
+  "loaded": true,
+  "stage": "complete",
+  "samples": [
+    {
+      "image": "backend\\samples\\20085291_test.jpg",
+      "image_sha256": "df2796eb4fb667978f28912984f93d2889ab71bf9d9e2953cb8e43ae7a5da6a9",
+      "width": 640,
+      "height": 640,
+      "input_size": 640,
+      "input_tensor_shape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "input_range": [
+        0.0,
+        255.0
+      ],
+      "resize_corner_check": [
+        0.0,
+        0.0,
+        640.0,
+        640.0
+      ],
+      "inference_seconds": 6.270255299999917,
+      "timing_note": "model.predict only; first image includes graph tracing; head diagnostic excluded",
+      "detection_count": 8,
+      "label_count": 9,
+      "detections": [
+        {
+          "decoder_index": 0,
+          "class_id": 4,
+          "class_name": "copper",
+          "confidence": 0.9389660358428955,
+          "bbox_input_xyxy": [
+            341.10589599609375,
+            236.30665588378906,
+            370.0982666015625,
+            266.82135009765625
+          ],
+          "bbox_xyxy": [
+            341.10589599609375,
+            236.30665588378906,
+            370.0982666015625,
+            266.82135009765625
+          ]
+        },
+        {
+          "decoder_index": 1,
+          "class_id": 1,
+          "class_name": "short",
+          "confidence": 0.9203835129737854,
+          "bbox_input_xyxy": [
+            199.46893310546875,
+            266.69580078125,
+            252.39974975585938,
+            293.2229309082031
+          ],
+          "bbox_xyxy": [
+            199.46893310546875,
+            266.69580078125,
+            252.39974975585938,
+            293.2229309082031
+          ]
+        },
+        {
+          "decoder_index": 2,
+          "class_id": 5,
+          "class_name": "pin-hole",
+          "confidence": 0.8942846059799194,
+          "bbox_input_xyxy": [
+            260.19769287109375,
+            165.0760955810547,
+            289.9752197265625,
+            191.8424072265625
+          ],
+          "bbox_xyxy": [
+            260.19769287109375,
+            165.0760955810547,
+            289.9752197265625,
+            191.8424072265625
+          ]
+        },
+        {
+          "decoder_index": 3,
+          "class_id": 0,
+          "class_name": "open",
+          "confidence": 0.7875461578369141,
+          "bbox_input_xyxy": [
+            261.4175109863281,
+            63.70223617553711,
+            297.379150390625,
+            90.38041687011719
+          ],
+          "bbox_xyxy": [
+            261.4175109863281,
+            63.70223617553711,
+            297.379150390625,
+            90.38041687011719
+          ]
+        },
+        {
+          "decoder_index": 4,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.7499811053276062,
+          "bbox_input_xyxy": [
+            296.8711242675781,
+            351.2690124511719,
+            322.9549865722656,
+            375.12213134765625
+          ],
+          "bbox_xyxy": [
+            296.8711242675781,
+            351.2690124511719,
+            322.9549865722656,
+            375.12213134765625
+          ]
+        },
+        {
+          "decoder_index": 5,
+          "class_id": 3,
+          "class_name": "spur",
+          "confidence": 0.747445821762085,
+          "bbox_input_xyxy": [
+            419.2589111328125,
+            333.87261962890625,
+            447.25445556640625,
+            360.76806640625
+          ],
+          "bbox_xyxy": [
+            419.2589111328125,
+            333.87261962890625,
+            447.25445556640625,
+            360.76806640625
+          ]
+        },
+        {
+          "decoder_index": 6,
+          "class_id": 0,
+          "class_name": "open",
+          "confidence": 0.6816133856773376,
+          "bbox_input_xyxy": [
+            403.9364013671875,
+            55.25559997558594,
+            438.7799377441406,
+            85.53900146484375
+          ],
+          "bbox_xyxy": [
+            403.9364013671875,
+            55.25559997558594,
+            438.7799377441406,
+            85.53900146484375
+          ]
+        },
+        {
+          "decoder_index": 7,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.6566615104675293,
+          "bbox_input_xyxy": [
+            139.93702697753906,
+            327.2806396484375,
+            165.8064727783203,
+            355.4704284667969
+          ],
+          "bbox_xyxy": [
+            139.93702697753906,
+            327.2806396484375,
+            165.8064727783203,
+            355.4704284667969
+          ]
+        }
+      ],
+      "ground_truth": [
+        {
+          "annotation_class_id": 1,
+          "class_id": 0,
+          "class_name": "open",
+          "bbox_xyxy": [
+            263,
+            63,
+            299,
+            90
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            201,
+            266,
+            251,
+            294
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            296,
+            350,
+            322,
+            376
+          ]
+        },
+        {
+          "annotation_class_id": 4,
+          "class_id": 3,
+          "class_name": "spur",
+          "bbox_xyxy": [
+            419,
+            333,
+            448,
+            361
+          ]
+        },
+        {
+          "annotation_class_id": 5,
+          "class_id": 4,
+          "class_name": "copper",
+          "bbox_xyxy": [
+            341,
+            236,
+            370,
+            267
+          ]
+        },
+        {
+          "annotation_class_id": 6,
+          "class_id": 5,
+          "class_name": "pin-hole",
+          "bbox_xyxy": [
+            260,
+            165,
+            291,
+            192
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            139,
+            327,
+            166,
+            356
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            324,
+            367,
+            350,
+            410
+          ]
+        },
+        {
+          "annotation_class_id": 1,
+          "class_id": 0,
+          "class_name": "open",
+          "bbox_xyxy": [
+            403,
+            53,
+            437,
+            87
+          ]
+        }
+      ],
+      "coordinate_issues": [],
+      "raw_head_summary": {
+        "boxes": {
+          "shape": [
+            1,
+            8400,
+            64
+          ],
+          "min": -11.885238647460938,
+          "max": 9.146119117736816
+        },
+        "classes": {
+          "shape": [
+            1,
+            8400,
+            6
+          ],
+          "min": 4.9734924512101486e-11,
+          "max": 0.9389660358428955
+        }
+      },
+      "comparison": {
+        "method": "one-to-one highest IoU, same class, IoU >= 0.5; smoke examples only",
+        "matched_correct_class": 8,
+        "unmatched_predictions": 0,
+        "unmatched_labels": 1,
+        "matches": [
+          {
+            "prediction_index": 0,
+            "label_index": 4,
+            "iou": 0.9774901783758025
+          },
+          {
+            "prediction_index": 2,
+            "label_index": 5,
+            "iou": 0.9522515697084287
+          },
+          {
+            "prediction_index": 7,
+            "label_index": 6,
+            "iou": 0.9313591493895493
+          },
+          {
+            "prediction_index": 5,
+            "label_index": 3,
+            "iou": 0.9272816198478852
+          },
+          {
+            "prediction_index": 1,
+            "label_index": 1,
+            "iou": 0.8975536848207833
+          },
+          {
+            "prediction_index": 3,
+            "label_index": 0,
+            "iou": 0.880072034923157
+          },
+          {
+            "prediction_index": 4,
+            "label_index": 2,
+            "iou": 0.8577843787342881
+          },
+          {
+            "prediction_index": 6,
+            "label_index": 8,
+            "iou": 0.8275693080230467
+          }
+        ],
+        "best_overlap_per_label_ignoring_class": [
+          {
+            "label_index": 0,
+            "expected_class": "open",
+            "best_iou_any_class": 0.880072034923157,
+            "best_prediction_index": 3,
+            "best_prediction_class": "open"
+          },
+          {
+            "label_index": 1,
+            "expected_class": "short",
+            "best_iou_any_class": 0.8975536848207833,
+            "best_prediction_index": 1,
+            "best_prediction_class": "short"
+          },
+          {
+            "label_index": 2,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.8577843787342881,
+            "best_prediction_index": 4,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 3,
+            "expected_class": "spur",
+            "best_iou_any_class": 0.9272816198478852,
+            "best_prediction_index": 5,
+            "best_prediction_class": "spur"
+          },
+          {
+            "label_index": 4,
+            "expected_class": "copper",
+            "best_iou_any_class": 0.9774901783758025,
+            "best_prediction_index": 0,
+            "best_prediction_class": "copper"
+          },
+          {
+            "label_index": 5,
+            "expected_class": "pin-hole",
+            "best_iou_any_class": 0.9522515697084287,
+            "best_prediction_index": 2,
+            "best_prediction_class": "pin-hole"
+          },
+          {
+            "label_index": 6,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.9313591493895493,
+            "best_prediction_index": 7,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 7,
+            "expected_class": "short",
+            "best_iou_any_class": 0.0,
+            "best_prediction_index": 7,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 8,
+            "expected_class": "open",
+            "best_iou_any_class": 0.8275693080230467,
+            "best_prediction_index": 6,
+            "best_prediction_class": "open"
+          }
+        ]
+      },
+      "comparison_image": "experiments\\keras_cpu\\results-640-v2\\20085291_test-comparison.png"
+    },
+    {
+      "image": "backend\\samples\\20085292_test.jpg",
+      "image_sha256": "af1714b88e4b510ddae78bf9edd1e8736322483a20f4d7f7ed0f4dd7a8d88b8a",
+      "width": 640,
+      "height": 640,
+      "input_size": 640,
+      "input_tensor_shape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "input_range": [
+        0.0,
+        255.0
+      ],
+      "resize_corner_check": [
+        0.0,
+        0.0,
+        640.0,
+        640.0
+      ],
+      "inference_seconds": 0.9017527999999402,
+      "timing_note": "model.predict only; first image includes graph tracing; head diagnostic excluded",
+      "detection_count": 7,
+      "label_count": 7,
+      "detections": [
+        {
+          "decoder_index": 0,
+          "class_id": 4,
+          "class_name": "copper",
+          "confidence": 0.9557101726531982,
+          "bbox_input_xyxy": [
+            302.5830383300781,
+            221.93017578125,
+            335.03302001953125,
+            253.7790985107422
+          ],
+          "bbox_xyxy": [
+            302.5830383300781,
+            221.93017578125,
+            335.03302001953125,
+            253.7790985107422
+          ]
+        },
+        {
+          "decoder_index": 1,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.8684842586517334,
+          "bbox_input_xyxy": [
+            524.3953857421875,
+            329.0635070800781,
+            549.9632568359375,
+            353.1327209472656
+          ],
+          "bbox_xyxy": [
+            524.3953857421875,
+            329.0635070800781,
+            549.9632568359375,
+            353.1327209472656
+          ]
+        },
+        {
+          "decoder_index": 2,
+          "class_id": 0,
+          "class_name": "open",
+          "confidence": 0.8669139742851257,
+          "bbox_input_xyxy": [
+            287.2897033691406,
+            178.6141357421875,
+            322.59521484375,
+            208.3604736328125
+          ],
+          "bbox_xyxy": [
+            287.2897033691406,
+            178.6141357421875,
+            322.59521484375,
+            208.3604736328125
+          ]
+        },
+        {
+          "decoder_index": 3,
+          "class_id": 1,
+          "class_name": "short",
+          "confidence": 0.8414207696914673,
+          "bbox_input_xyxy": [
+            459.37713623046875,
+            125.07698059082031,
+            514.2259521484375,
+            149.52687072753906
+          ],
+          "bbox_xyxy": [
+            459.37713623046875,
+            125.07698059082031,
+            514.2259521484375,
+            149.52687072753906
+          ]
+        },
+        {
+          "decoder_index": 4,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.8403280377388,
+          "bbox_input_xyxy": [
+            296.8919677734375,
+            21.382144927978516,
+            323.34930419921875,
+            45.7447395324707
+          ],
+          "bbox_xyxy": [
+            296.8919677734375,
+            21.382144927978516,
+            323.34930419921875,
+            45.7447395324707
+          ]
+        },
+        {
+          "decoder_index": 5,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.7366758584976196,
+          "bbox_input_xyxy": [
+            407.6456298828125,
+            385.4289245605469,
+            439.0942687988281,
+            413.3643798828125
+          ],
+          "bbox_xyxy": [
+            407.6456298828125,
+            385.4289245605469,
+            439.0942687988281,
+            413.3643798828125
+          ]
+        },
+        {
+          "decoder_index": 6,
+          "class_id": 3,
+          "class_name": "spur",
+          "confidence": 0.6090888381004333,
+          "bbox_input_xyxy": [
+            197.71726989746094,
+            182.50062561035156,
+            226.94625854492188,
+            211.44410705566406
+          ],
+          "bbox_xyxy": [
+            197.71726989746094,
+            182.50062561035156,
+            226.94625854492188,
+            211.44410705566406
+          ]
+        }
+      ],
+      "ground_truth": [
+        {
+          "annotation_class_id": 1,
+          "class_id": 0,
+          "class_name": "open",
+          "bbox_xyxy": [
+            289,
+            178,
+            322,
+            209
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            463,
+            126,
+            516,
+            151
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            407,
+            384,
+            432,
+            412
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            296,
+            21,
+            323,
+            47
+          ]
+        },
+        {
+          "annotation_class_id": 4,
+          "class_id": 3,
+          "class_name": "spur",
+          "bbox_xyxy": [
+            199,
+            184,
+            227,
+            212
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            526,
+            327,
+            551,
+            352
+          ]
+        },
+        {
+          "annotation_class_id": 5,
+          "class_id": 4,
+          "class_name": "copper",
+          "bbox_xyxy": [
+            302,
+            221,
+            335,
+            255
+          ]
+        }
+      ],
+      "coordinate_issues": [],
+      "raw_head_summary": {
+        "boxes": {
+          "shape": [
+            1,
+            8400,
+            64
+          ],
+          "min": -12.098398208618164,
+          "max": 8.628808975219727
+        },
+        "classes": {
+          "shape": [
+            1,
+            8400,
+            6
+          ],
+          "min": 4.872170578096302e-08,
+          "max": 0.9557101726531982
+        }
+      },
+      "comparison": {
+        "method": "one-to-one highest IoU, same class, IoU >= 0.5; smoke examples only",
+        "matched_correct_class": 7,
+        "unmatched_predictions": 0,
+        "unmatched_labels": 0,
+        "matches": [
+          {
+            "prediction_index": 0,
+            "label_index": 6,
+            "iou": 0.9193213023329003
+          },
+          {
+            "prediction_index": 2,
+            "label_index": 0,
+            "iou": 0.8992732367485352
+          },
+          {
+            "prediction_index": 4,
+            "label_index": 3,
+            "iou": 0.895215329706562
+          },
+          {
+            "prediction_index": 6,
+            "label_index": 4,
+            "iou": 0.8886844882472064
+          },
+          {
+            "prediction_index": 3,
+            "label_index": 1,
+            "iou": 0.8249834956766853
+          },
+          {
+            "prediction_index": 1,
+            "label_index": 5,
+            "iou": 0.7956869318398048
+          },
+          {
+            "prediction_index": 5,
+            "label_index": 2,
+            "iou": 0.6947763473901161
+          }
+        ],
+        "best_overlap_per_label_ignoring_class": [
+          {
+            "label_index": 0,
+            "expected_class": "open",
+            "best_iou_any_class": 0.8992732367485352,
+            "best_prediction_index": 2,
+            "best_prediction_class": "open"
+          },
+          {
+            "label_index": 1,
+            "expected_class": "short",
+            "best_iou_any_class": 0.8249834956766853,
+            "best_prediction_index": 3,
+            "best_prediction_class": "short"
+          },
+          {
+            "label_index": 2,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.6947763473901161,
+            "best_prediction_index": 5,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 3,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.895215329706562,
+            "best_prediction_index": 4,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 4,
+            "expected_class": "spur",
+            "best_iou_any_class": 0.8886844882472064,
+            "best_prediction_index": 6,
+            "best_prediction_class": "spur"
+          },
+          {
+            "label_index": 5,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.7956869318398048,
+            "best_prediction_index": 1,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 6,
+            "expected_class": "copper",
+            "best_iou_any_class": 0.9193213023329003,
+            "best_prediction_index": 0,
+            "best_prediction_class": "copper"
+          }
+        ]
+      },
+      "comparison_image": "experiments\\keras_cpu\\results-640-v2\\20085292_test-comparison.png"
+    },
+    {
+      "image": "backend\\samples\\20085293_test.jpg",
+      "image_sha256": "058e2a43647cc3dadbc5a8b733a9546c1d35067720af4691ed4b9a45381a4462",
+      "width": 640,
+      "height": 640,
+      "input_size": 640,
+      "input_tensor_shape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "input_range": [
+        0.0,
+        255.0
+      ],
+      "resize_corner_check": [
+        0.0,
+        0.0,
+        640.0,
+        640.0
+      ],
+      "inference_seconds": 0.8089638999999806,
+      "timing_note": "model.predict only; first image includes graph tracing; head diagnostic excluded",
+      "detection_count": 7,
+      "label_count": 7,
+      "detections": [
+        {
+          "decoder_index": 0,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "confidence": 0.8917407989501953,
+          "bbox_input_xyxy": [
+            240.38558959960938,
+            498.85357666015625,
+            269.5856628417969,
+            525.2235717773438
+          ],
+          "bbox_xyxy": [
+            240.38558959960938,
+            498.85357666015625,
+            269.5856628417969,
+            525.2235717773438
+          ]
+        },
+        {
+          "decoder_index": 1,
+          "class_id": 0,
+          "class_name": "open",
+          "confidence": 0.8542978167533875,
+          "bbox_input_xyxy": [
+            154.62435913085938,
+            150.30120849609375,
+            200.10345458984375,
+            182.77877807617188
+          ],
+          "bbox_xyxy": [
+            154.62435913085938,
+            150.30120849609375,
+            200.10345458984375,
+            182.77877807617188
+          ]
+        },
+        {
+          "decoder_index": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "confidence": 0.8095226287841797,
+          "bbox_input_xyxy": [
+            360.3258056640625,
+            252.3993682861328,
+            420.50164794921875,
+            276.5708923339844
+          ],
+          "bbox_xyxy": [
+            360.3258056640625,
+            252.3993682861328,
+            420.50164794921875,
+            276.5708923339844
+          ]
+        },
+        {
+          "decoder_index": 3,
+          "class_id": 5,
+          "class_name": "pin-hole",
+          "confidence": 0.71596759557724,
+          "bbox_input_xyxy": [
+            80.88870239257812,
+            267.1209716796875,
+            108.86959075927734,
+            292.502685546875
+          ],
+          "bbox_xyxy": [
+            80.88870239257812,
+            267.1209716796875,
+            108.86959075927734,
+            292.502685546875
+          ]
+        },
+        {
+          "decoder_index": 4,
+          "class_id": 3,
+          "class_name": "spur",
+          "confidence": 0.4322216212749481,
+          "bbox_input_xyxy": [
+            286.48736572265625,
+            145.97450256347656,
+            315.7103271484375,
+            173.5335235595703
+          ],
+          "bbox_xyxy": [
+            286.48736572265625,
+            145.97450256347656,
+            315.7103271484375,
+            173.5335235595703
+          ]
+        },
+        {
+          "decoder_index": 5,
+          "class_id": 1,
+          "class_name": "short",
+          "confidence": 0.3017275333404541,
+          "bbox_input_xyxy": [
+            72.0644302368164,
+            417.1621398925781,
+            102.15943908691406,
+            476.7225646972656
+          ],
+          "bbox_xyxy": [
+            72.0644302368164,
+            417.1621398925781,
+            102.15943908691406,
+            476.7225646972656
+          ]
+        },
+        {
+          "decoder_index": 6,
+          "class_id": 1,
+          "class_name": "short",
+          "confidence": 0.2751957178115845,
+          "bbox_input_xyxy": [
+            157.13218688964844,
+            451.31536865234375,
+            197.85379028320312,
+            527.6259155273438
+          ],
+          "bbox_xyxy": [
+            157.13218688964844,
+            451.31536865234375,
+            197.85379028320312,
+            527.6259155273438
+          ]
+        }
+      ],
+      "ground_truth": [
+        {
+          "annotation_class_id": 1,
+          "class_id": 0,
+          "class_name": "open",
+          "bbox_xyxy": [
+            156,
+            149,
+            199,
+            184
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            366,
+            253,
+            418,
+            277
+          ]
+        },
+        {
+          "annotation_class_id": 4,
+          "class_id": 3,
+          "class_name": "spur",
+          "bbox_xyxy": [
+            286,
+            145,
+            315,
+            173
+          ]
+        },
+        {
+          "annotation_class_id": 6,
+          "class_id": 5,
+          "class_name": "pin-hole",
+          "bbox_xyxy": [
+            80,
+            267,
+            109,
+            293
+          ]
+        },
+        {
+          "annotation_class_id": 3,
+          "class_id": 2,
+          "class_name": "mousebite",
+          "bbox_xyxy": [
+            241,
+            498,
+            270,
+            525
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            73,
+            420,
+            103,
+            480
+          ]
+        },
+        {
+          "annotation_class_id": 2,
+          "class_id": 1,
+          "class_name": "short",
+          "bbox_xyxy": [
+            167,
+            457,
+            197,
+            524
+          ]
+        }
+      ],
+      "coordinate_issues": [],
+      "raw_head_summary": {
+        "boxes": {
+          "shape": [
+            1,
+            8400,
+            64
+          ],
+          "min": -17.67631721496582,
+          "max": 20.30881118774414
+        },
+        "classes": {
+          "shape": [
+            1,
+            8400,
+            6
+          ],
+          "min": 1.4415811599999273e-10,
+          "max": 0.8917407393455505
+        }
+      },
+      "comparison": {
+        "method": "one-to-one highest IoU, same class, IoU >= 0.5; smoke examples only",
+        "matched_correct_class": 7,
+        "unmatched_predictions": 0,
+        "unmatched_labels": 0,
+        "matches": [
+          {
+            "prediction_index": 3,
+            "label_index": 3,
+            "iou": 0.9419136634924071
+          },
+          {
+            "prediction_index": 0,
+            "label_index": 4,
+            "iou": 0.9277797740998769
+          },
+          {
+            "prediction_index": 4,
+            "label_index": 2,
+            "iou": 0.9099893351172103
+          },
+          {
+            "prediction_index": 1,
+            "label_index": 0,
+            "iou": 0.8808087568481829
+          },
+          {
+            "prediction_index": 5,
+            "label_index": 5,
+            "iou": 0.8532478289796228
+          },
+          {
+            "prediction_index": 2,
+            "label_index": 1,
+            "iou": 0.8299298542159371
+          },
+          {
+            "prediction_index": 6,
+            "label_index": 6,
+            "iou": 0.6468247386506931
+          }
+        ],
+        "best_overlap_per_label_ignoring_class": [
+          {
+            "label_index": 0,
+            "expected_class": "open",
+            "best_iou_any_class": 0.8808087568481829,
+            "best_prediction_index": 1,
+            "best_prediction_class": "open"
+          },
+          {
+            "label_index": 1,
+            "expected_class": "short",
+            "best_iou_any_class": 0.8299298542159371,
+            "best_prediction_index": 2,
+            "best_prediction_class": "short"
+          },
+          {
+            "label_index": 2,
+            "expected_class": "spur",
+            "best_iou_any_class": 0.9099893351172103,
+            "best_prediction_index": 4,
+            "best_prediction_class": "spur"
+          },
+          {
+            "label_index": 3,
+            "expected_class": "pin-hole",
+            "best_iou_any_class": 0.9419136634924071,
+            "best_prediction_index": 3,
+            "best_prediction_class": "pin-hole"
+          },
+          {
+            "label_index": 4,
+            "expected_class": "mousebite",
+            "best_iou_any_class": 0.9277797740998769,
+            "best_prediction_index": 0,
+            "best_prediction_class": "mousebite"
+          },
+          {
+            "label_index": 5,
+            "expected_class": "short",
+            "best_iou_any_class": 0.8532478289796228,
+            "best_prediction_index": 5,
+            "best_prediction_class": "short"
+          },
+          {
+            "label_index": 6,
+            "expected_class": "short",
+            "best_iou_any_class": 0.6468247386506931,
+            "best_prediction_index": 6,
+            "best_prediction_class": "short"
+          }
+        ]
+      },
+      "comparison_image": "experiments\\keras_cpu\\results-640-v2\\20085293_test-comparison.png"
+    }
+  ],
+  "created_at": "2026-12-06T03:21:21.249788+00:00",
+  "environment": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "tensorflow-cpu": "2.20.0",
+    "keras": "3.14.0",
+    "keras-cv": "0.9.0",
+    "numpy": "1.26.4",
+    "Pillow": "12.1.0",
+    "h5py": "3.16.0"
+  },
+  "experiment_size": 640,
+  "model_sha256_before": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+  "cpu_devices": [
+    "/physical_device:CPU:0"
+  ],
+  "gpu_devices": [],
+  "archive": {
+    "filename": "pcb_yolov8_detector.keras",
+    "size_bytes": 41886442,
+    "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046",
+    "metadata": {
+      "keras_version": "3.14.0",
+      "date_saved": "2026-04-20@10:33:41"
+    },
+    "config": {
+      "module": "keras_cv.src.models.object_detection.yolo_v8.yolo_v8_detector",
+      "class_name": "YOLOV8Detector",
+      "config": {
+        "num_classes": 6,
+        "bounding_box_format": "xyxy",
+        "fpn_depth": 1,
+        "backbone": {
+          "module": "keras_cv.src.models.object_detection.yolo_v8.yolo_v8_backbone",
+          "class_name": "YOLOV8Backbone",
+          "config": {
+            "name": "yolov8_backbone",
+            "trainable": true,
+            "include_rescaling": true,
+            "input_shape": [
+              null,
+              null,
+              3
+            ],
+            "stackwise_channels": [
+              32,
+              64,
+              128,
+              256
+            ],
+            "stackwise_depth": [
+              1,
+              2,
+              2,
+              1
+            ],
+            "activation": "swish"
+          },
+          "registered_name": "keras_cv>YOLOV8Backbone",
+          "build_config": {
+            "input_shape": null
+          },
+          "compile_config": {}
+        },
+        "label_encoder": {
+          "module": "keras_cv.src.models.object_detection.yolo_v8.yolo_v8_label_encoder",
+          "class_name": "YOLOV8LabelEncoder",
+          "config": {
+            "name": "yolov8_label_encoder",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null
+            },
+            "max_anchor_matches": 10,
+            "num_classes": 6,
+            "alpha": 0.5,
+            "beta": 6.0,
+            "epsilon": 1e-09
+          },
+          "registered_name": "keras_cv>YOLOV8LabelEncoder",
+          "build_config": {
+            "input_shape": [
+              4,
+              8400,
+              6
+            ]
+          }
+        },
+        "prediction_decoder": {
+          "module": "keras_cv.src.layers.object_detection.non_max_suppression",
+          "class_name": "NonMaxSuppression",
+          "config": {
+            "name": "non_max_suppression",
+            "trainable": true,
+            "dtype": {
+              "module": "keras",
+              "class_name": "DTypePolicy",
+              "config": {
+                "name": "float32"
+              },
+              "registered_name": null,
+              "shared_object_id": 2468733697936
+            },
+            "bounding_box_format": "xyxy",
+            "from_logits": false,
+            "iou_threshold": 0.7,
+            "confidence_threshold": 0.2,
+            "max_detections": 100
+          },
+          "registered_name": "keras_cv>NonMaxSuppression"
+        }
+      },
+      "registered_name": "keras_cv>YOLOV8Detector",
+      "build_config": {
+        "input_shape": null
+      },
+      "compile_config": {
+        "optimizer": {
+          "module": "keras.optimizers",
+          "class_name": "Adam",
+          "config": {
+            "name": "adam",
+            "learning_rate": 0.0010000000474974513,
+            "weight_decay": null,
+            "clipnorm": null,
+            "global_clipnorm": 10.0,
+            "clipvalue": null,
+            "use_ema": false,
+            "ema_momentum": 0.99,
+            "ema_overwrite_frequency": null,
+            "loss_scale_factor": null,
+            "gradient_accumulation_steps": null,
+            "beta_1": 0.9,
+            "beta_2": 0.999,
+            "epsilon": 1e-07,
+            "amsgrad": false
+          },
+          "registered_name": null
+        },
+        "loss": {
+          "box": {
+            "module": "keras_cv.src.losses.ciou_loss",
+            "class_name": "CIoULoss",
+            "config": {
+              "name": "c_io_u_loss",
+              "reduction": "sum",
+              "eps": 1e-07
+            },
+            "registered_name": "keras_cv>CIoULoss"
+          },
+          "class": {
+            "module": "keras.losses",
+            "class_name": "BinaryCrossentropy",
+            "config": {
+              "name": "binary_crossentropy",
+              "reduction": "sum",
+              "from_logits": false,
+              "label_smoothing": 0.0,
+              "axis": -1
+            },
+            "registered_name": null
+          }
+        },
+        "loss_weights": null,
+        "metrics": null,
+        "weighted_metrics": null,
+        "run_eagerly": false,
+        "steps_per_execution": 1,
+        "jit_compile": false
+      }
+    },
+    "weight_datasets": [
+      {
+        "path": "layers/batch_normalization/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_1/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_1/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_1/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_1/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_10/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_10/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_10/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_10/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_11/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_11/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_11/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_11/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_12/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_12/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_12/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_12/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_13/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_13/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_13/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_13/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_14/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_14/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_14/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_14/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_15/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_15/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_15/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_15/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_16/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_16/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_16/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_16/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_17/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_17/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_17/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_17/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_18/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_18/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_18/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_18/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_19/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_19/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_19/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_19/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_2/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_2/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_2/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_2/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_20/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_20/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_20/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_20/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_21/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_21/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_21/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_21/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_22/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_22/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_22/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_22/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_23/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_23/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_23/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_23/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_24/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_24/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_24/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_24/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_25/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_25/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_25/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_25/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_26/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_26/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_26/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_26/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_27/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_27/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_27/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_27/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_28/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_28/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_28/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_28/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_29/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_29/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_29/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_29/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_3/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_3/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_3/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_3/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_30/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_30/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_30/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_30/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_31/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_31/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_31/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_31/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_32/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_32/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_32/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_32/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_33/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_33/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_33/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_33/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_4/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_4/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_4/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_4/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_5/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_5/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_5/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_5/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_6/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_6/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_6/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_6/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_7/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_7/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_7/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_7/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_8/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_8/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_8/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_8/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_9/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_9/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_9/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/batch_normalization_9/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d/vars/0",
+        "shape": [
+          1,
+          1,
+          384,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_1/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_10/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_11/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_12/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_13/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_14/vars/0",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_15/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_16/vars/0",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_17/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_18/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_19/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_2/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_20/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_21/vars/0",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_22/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_23/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_24/vars/0",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_25/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_26/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_27/vars/0",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_28/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_29/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_3/vars/0",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_30/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_31/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_32/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_33/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_34/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_34/vars/1",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_35/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_35/vars/1",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_36/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_36/vars/1",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_37/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_37/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_38/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_38/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_39/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_39/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_4/vars/0",
+        "shape": [
+          1,
+          1,
+          192,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_5/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_6/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_7/vars/0",
+        "shape": [
+          1,
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_8/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/conv2d_9/vars/0",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization/vars/0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization/vars/1",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization/vars/2",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization/vars/3",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_1/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_1/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_1/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_1/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_10/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_10/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_10/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_10/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_11/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_11/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_11/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_11/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_12/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_12/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_12/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_12/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_13/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_13/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_13/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_13/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_14/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_14/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_14/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_14/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_15/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_15/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_15/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_15/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_16/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_16/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_16/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_16/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_17/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_17/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_17/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_17/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_18/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_18/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_18/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_18/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_19/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_19/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_19/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_19/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_2/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_2/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_2/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_2/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_20/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_20/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_20/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_20/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_21/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_21/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_21/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_21/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_22/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_22/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_22/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_22/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_23/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_23/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_23/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_23/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_24/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_24/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_24/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_24/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_25/vars/0",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_25/vars/1",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_25/vars/2",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_25/vars/3",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_26/vars/0",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_26/vars/1",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_26/vars/2",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_26/vars/3",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_3/vars/0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_3/vars/1",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_3/vars/2",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_3/vars/3",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_4/vars/0",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_4/vars/1",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_4/vars/2",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_4/vars/3",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_5/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_5/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_5/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_5/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_6/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_6/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_6/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_6/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_7/vars/0",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_7/vars/1",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_7/vars/2",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_7/vars/3",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_8/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_8/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_8/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_8/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_9/vars/0",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_9/vars/1",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_9/vars/2",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/batch_normalization_9/vars/3",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d/vars/0",
+        "shape": [
+          3,
+          3,
+          3,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_1/vars/0",
+        "shape": [
+          3,
+          3,
+          16,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_10/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_11/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_12/vars/0",
+        "shape": [
+          1,
+          1,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_13/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_14/vars/0",
+        "shape": [
+          1,
+          1,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_15/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_16/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_17/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_18/vars/0",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_19/vars/0",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_2/vars/0",
+        "shape": [
+          1,
+          1,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_20/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_21/vars/0",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_22/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_23/vars/0",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_24/vars/0",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_25/vars/0",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_26/vars/0",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_3/vars/0",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_4/vars/0",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_5/vars/0",
+        "shape": [
+          1,
+          1,
+          48,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_6/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_7/vars/0",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_8/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "layers/functional/layers/conv2d_9/vars/0",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/0",
+        "shape": [],
+        "dtype": "int64"
+      },
+      {
+        "path": "optimizer/vars/1",
+        "shape": [],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/10",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/100",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/101",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/102",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/103",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/104",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/105",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/106",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/107",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/108",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/109",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/11",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/110",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/111",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/112",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/113",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/114",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/115",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/116",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/117",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/118",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/119",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/12",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/120",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/121",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/122",
+        "shape": [
+          3,
+          3,
+          128,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/123",
+        "shape": [
+          3,
+          3,
+          128,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/124",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/125",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/126",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/127",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/128",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/129",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/13",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/130",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/131",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/132",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/133",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/134",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/135",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/136",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/137",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/138",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/139",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/14",
+        "shape": [
+          1,
+          1,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/140",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/141",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/142",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/143",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/144",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/145",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/146",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/147",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/148",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/149",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/15",
+        "shape": [
+          1,
+          1,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/150",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/151",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/152",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/153",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/154",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/155",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/156",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/157",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/158",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/159",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/16",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/160",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/161",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/162",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/163",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/164",
+        "shape": [
+          1,
+          1,
+          384,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/165",
+        "shape": [
+          1,
+          1,
+          384,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/166",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/167",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/168",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/169",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/17",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/170",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/171",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/172",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/173",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/174",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/175",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/176",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/177",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/178",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/179",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/18",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/180",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/181",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/182",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/183",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/184",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/185",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/186",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/187",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/188",
+        "shape": [
+          1,
+          1,
+          192,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/189",
+        "shape": [
+          1,
+          1,
+          192,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/19",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/190",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/191",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/192",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/193",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/194",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/195",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/196",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/197",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/198",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/199",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/2",
+        "shape": [
+          3,
+          3,
+          3,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/20",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/200",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/201",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/202",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/203",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/204",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/205",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/206",
+        "shape": [
+          1,
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/207",
+        "shape": [
+          1,
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/208",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/209",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/21",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/210",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/211",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/212",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/213",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/214",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/215",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/216",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/217",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/218",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/219",
+        "shape": [
+          1,
+          1,
+          192,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/22",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/220",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/221",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/222",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/223",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/224",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/225",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/226",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/227",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/228",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/229",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/23",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/230",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/231",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/232",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/233",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/234",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/235",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/236",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/237",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/238",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/239",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/24",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/240",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/241",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/242",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/243",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/244",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/245",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/246",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/247",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/248",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/249",
+        "shape": [
+          1,
+          1,
+          256,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/25",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/250",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/251",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/252",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/253",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/254",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/255",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/256",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/257",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/258",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/259",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/26",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/260",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/261",
+        "shape": [
+          1,
+          1,
+          384,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/262",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/263",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/264",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/265",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/266",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/267",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/268",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/269",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/27",
+        "shape": [
+          3,
+          3,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/270",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/271",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/272",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/273",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/274",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/275",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/276",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/277",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/278",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/279",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/28",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/280",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/281",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/282",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/283",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/284",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/285",
+        "shape": [
+          3,
+          3,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/286",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/287",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/288",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/289",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/29",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/290",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/291",
+        "shape": [
+          1,
+          1,
+          512,
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/292",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/293",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/294",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/295",
+        "shape": [
+          256
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/296",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/297",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/298",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/299",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/3",
+        "shape": [
+          3,
+          3,
+          3,
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/30",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/300",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/301",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/302",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/303",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/304",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/305",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/306",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/307",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/308",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/309",
+        "shape": [
+          3,
+          3,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/31",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/310",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/311",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/312",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/313",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/314",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/315",
+        "shape": [
+          3,
+          3,
+          256,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/316",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/317",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/318",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/319",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/32",
+        "shape": [
+          1,
+          1,
+          48,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/320",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/321",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/322",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/323",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/324",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/325",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/326",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/327",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/328",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/329",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/33",
+        "shape": [
+          1,
+          1,
+          48,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/330",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/331",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/332",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/333",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/334",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/335",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/336",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/337",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/338",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/339",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/34",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/340",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/341",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/342",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/343",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/344",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/345",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/346",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/347",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/348",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/349",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/35",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/350",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/351",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/352",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/353",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/354",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/355",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/356",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/357",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/358",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/359",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/36",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/360",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/361",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/362",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/363",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/364",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/365",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/366",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/367",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/368",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/369",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/37",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/370",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/371",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/372",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/373",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/374",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/375",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/376",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/377",
+        "shape": [
+          1,
+          1,
+          64,
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/378",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/379",
+        "shape": [
+          6
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/38",
+        "shape": [
+          3,
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/380",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/381",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/382",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/383",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/384",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/385",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/386",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/387",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/388",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/389",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/39",
+        "shape": [
+          3,
+          3,
+          32,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/390",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/391",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/4",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/40",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/41",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/42",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/43",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/44",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/45",
+        "shape": [
+          1,
+          1,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/46",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/47",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/48",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/49",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/5",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/50",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/51",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/52",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/53",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/54",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/55",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/56",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/57",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/58",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/59",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/6",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/60",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/61",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/62",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/63",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/64",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/65",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/66",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/67",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/68",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/69",
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/7",
+        "shape": [
+          16
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/70",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/71",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/72",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/73",
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/74",
+        "shape": [
+          1,
+          1,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/75",
+        "shape": [
+          1,
+          1,
+          128,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/76",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/77",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/78",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/79",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/8",
+        "shape": [
+          3,
+          3,
+          16,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/80",
+        "shape": [
+          3,
+          3,
+          64,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/81",
+        "shape": [
+          3,
+          3,
+          64,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/82",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/83",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/84",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/85",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/86",
+        "shape": [
+          1,
+          1,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/87",
+        "shape": [
+          1,
+          1,
+          128,
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/88",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/89",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/9",
+        "shape": [
+          3,
+          3,
+          16,
+          32
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/90",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/91",
+        "shape": [
+          128
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/92",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/93",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/94",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/95",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/96",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/97",
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/98",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "path": "optimizer/vars/99",
+        "shape": [
+          3,
+          3,
+          64,
+          64
+        ],
+        "dtype": "float32"
+      }
+    ],
+    "optimizer_scalars": {
+      "optimizer/vars/0": 2290,
+      "optimizer/vars/1": 0.0010000000474974513
+    }
+  },
+  "model_load_seconds": 2.166794199999913,
+  "model_class": "YOLOV8Detector",
+  "input_shape": "(None, None, None, 3)",
+  "num_classes": 6,
+  "bounding_box_format": "xyxy",
+  "decoder": {
+    "name": "non_max_suppression",
+    "trainable": true,
+    "dtype": {
+      "module": "keras",
+      "class_name": "DTypePolicy",
+      "config": {
+        "name": "float32"
+      },
+      "registered_name": null
+    },
+    "bounding_box_format": "xyxy",
+    "from_logits": false,
+    "iou_threshold": 0.7,
+    "confidence_threshold": 0.2,
+    "max_detections": 100
+  },
+  "rescaling_layers": [
+    {
+      "name": "rescaling",
+      "trainable": true,
+      "dtype": {
+        "module": "keras",
+        "class_name": "DTypePolicy",
+        "config": {
+          "name": "float32"
+        },
+        "registered_name": null
+      },
+      "scale": 0.00392156862745098,
+      "offset": 0.0
+    }
+  ],
+  "class_names_from_training_source": {
+    "0": "open",
+    "1": "short",
+    "2": "mousebite",
+    "3": "spur",
+    "4": "copper",
+    "5": "pin-hole"
+  },
+  "preprocessing": {
+    "decode": "tf.image.decode_jpeg(channels=3)",
+    "dtype": "float32",
+    "range": [
+      0,
+      255
+    ],
+    "resize": "original keras_cv.layers.JitteredResize",
+    "target_size": 640,
+    "scale_factor": [
+      1.0,
+      1.0
+    ],
+    "external_normalization": false,
+    "exif_transpose": false,
+    "notes": "Input size is an explicit experiment setting; archive accepts dynamic spatial dimensions."
+  },
+  "model_sha256_after": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046"
+}

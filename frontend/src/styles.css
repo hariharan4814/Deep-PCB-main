@@ -1,0 +1,472 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-neutral: var(--neutral);
+  --color-neutral-soft: var(--neutral-soft);
+  --shadow-panel: var(--shadow-panel);
+  --shadow-lift: var(--shadow-lift);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-deep-foreground: var(--brand-deep-foreground);
+  --color-brand-glow: var(--brand-glow);
+  --font-sans:
+    "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial,
+    sans-serif;
+  --font-display:
+    "Space Grotesk", "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.975 0.006 153.8);
+  --foreground: oklch(0.245 0.039 264.4);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.245 0.039 264.4);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.245 0.039 264.4);
+  --primary: oklch(0.527 0.137 150.1);
+  --primary-foreground: oklch(0.99 0.005 150);
+  --secondary: oklch(0.96 0.007 160.1);
+  --secondary-foreground: oklch(0.245 0.039 264.4);
+  --muted: oklch(0.96 0.007 160.1);
+  --muted-foreground: oklch(0.5 0.041 257.4);
+  --accent: oklch(0.961 0.017 159.1);
+  --accent-foreground: oklch(0.448 0.108 151.3);
+  --destructive: oklch(0.505 0.19 27.5);
+  --destructive-foreground: oklch(0.99 0.005 20);
+  --border: oklch(0.92 0.011 158.8);
+  --input: oklch(0.87 0.014 158.8);
+  --ring: oklch(0.631 0.153 152.6);
+
+  /* Status tones: always paired with an icon and a text label. */
+  --success: oklch(0.448 0.108 151.3);
+  --success-soft: oklch(0.961 0.017 159.1);
+  --warning: oklch(0.5 0.13 49);
+  --warning-soft: oklch(0.967 0.032 85.5);
+  --info: oklch(0.488 0.217 264.4);
+  --info-soft: oklch(0.951 0.022 265.8);
+  --danger: oklch(0.505 0.19 27.5);
+  --danger-soft: oklch(0.957 0.018 17.5);
+  --neutral: oklch(0.42 0.04 257.4);
+  --neutral-soft: oklch(0.957 0.006 255.5);
+
+  /* One colour per defect class, used with its text label. */
+  --defect-open: oklch(0.577 0.215 27.3);
+  --defect-short: oklch(0.541 0.247 293);
+  --defect-mousebite: oklch(0.666 0.157 58.3);
+  --defect-spur: oklch(0.609 0.111 221.7);
+  --defect-copper: oklch(0.592 0.218 0.6);
+  --defect-pin-hole: oklch(0.546 0.215 262.9);
+  --defect-other: oklch(0.45 0.03 257);
+
+  /* Deep green surface for image overlays and the landing call-to-action band. */
+  --brand-deep: oklch(0.27 0.06 155);
+  --brand-deep-foreground: oklch(0.97 0.02 155);
+  --brand-glow: oklch(0.82 0.19 150);
+  --shadow-lift:
+    0 24px 48px -20px oklch(0.27 0.06 155 / 0.35), 0 4px 12px oklch(0.27 0.06 155 / 0.08);
+
+  --shadow-panel:
+    0 1px 2px oklch(0.245 0.039 264.4 / 0.05), 0 1px 1px oklch(0.245 0.039 264.4 / 0.03);
+
+  --chart-1: oklch(0.527 0.137 150.1);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.245 0.039 264.4);
+  --sidebar-primary: oklch(0.527 0.137 150.1);
+  --sidebar-primary-foreground: oklch(0.99 0.005 150);
+  --sidebar-accent: oklch(0.961 0.017 159.1);
+  --sidebar-accent-foreground: oklch(0.448 0.108 151.3);
+  --sidebar-border: oklch(0.92 0.011 158.8);
+  --sidebar-ring: oklch(0.631 0.153 152.6);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes indeterminate-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+@utility animate-indeterminate {
+  animation: indeterminate-slide 1.4s ease-in-out infinite;
+}
+
+/* Decorative motion for the public pages. Every animated element carries data-anim so it
+   can be switched off below; none of it conveys information on its own. */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes trace-flow {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes via-blink {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes slow-zoom {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes scan-vertical {
+  from {
+    top: 6%;
+  }
+  to {
+    top: 94%;
+  }
+}
+
+@keyframes scan-illustration {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(292px);
+  }
+}
+
+@keyframes box-reveal {
+  0%,
+  12% {
+    opacity: 0;
+  }
+  24%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@utility animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@utility animate-trace-draw {
+  stroke-dasharray: 100;
+  animation: trace-flow 2.4s ease-out both;
+}
+
+@utility animate-trace-pulse {
+  stroke-dasharray: 5 95;
+  animation: trace-flow 5s linear infinite;
+}
+
+@utility animate-via-blink {
+  animation: via-blink 3s ease-in-out infinite;
+}
+
+@utility animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+@utility animate-slow-zoom {
+  animation: slow-zoom 26s ease-in-out infinite alternate;
+}
+
+@utility animate-scan-vertical {
+  animation: scan-vertical 4.5s ease-in-out infinite alternate;
+}
+
+@utility animate-scan-illustration {
+  animation: scan-illustration 4.5s ease-in-out infinite alternate;
+}
+
+@utility animate-box-reveal {
+  animation: box-reveal 9s ease-in-out infinite both;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Runs once when a page appears; "backwards" so no transform lingers afterwards. */
+@utility animate-page-enter {
+  animation: page-enter 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+/* Hover and pointer effects: transforms and opacity only, so they stay on the compositor.
+   hover-lift uses the separate "translate" property so it composes with entrance animations. */
+@utility hover-lift {
+  transition:
+    translate 0.25s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.25s ease;
+
+  &:hover {
+    translate: 0 -4px;
+    box-shadow: var(--shadow-lift);
+  }
+}
+
+@utility spotlight {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(
+      260px circle at var(--mx, 50%) var(--my, 50%),
+      color-mix(in oklab, var(--primary) 16%, transparent),
+      transparent 70%
+    );
+  }
+
+  &:hover::before {
+    opacity: 1;
+  }
+}
+
+@utility pointer-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 520px;
+  height: 520px;
+  margin: -260px 0 0 -260px;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle,
+    color-mix(in oklab, var(--brand-glow) 45%, transparent),
+    transparent 65%
+  );
+  transform: translate3d(var(--gx, 50vw), var(--gy, 40vh), 0);
+  transition:
+    opacity 0.4s ease,
+    transform 0.18s ease-out;
+  will-change: transform;
+}
+
+@utility tilt {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.2s ease-out;
+  will-change: transform;
+}
+
+@utility btn-shine {
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      105deg,
+      transparent 35%,
+      color-mix(in oklab, var(--primary-foreground) 40%, transparent) 50%,
+      transparent 65%
+    );
+    transform: translateX(-120%);
+    transition: transform 0.7s ease;
+  }
+
+  &:hover::after {
+    transform: translateX(120%);
+  }
+}
+
+@utility dot-grid {
+  background-image: radial-gradient(
+    color-mix(in oklab, var(--primary) 22%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
+
+[data-pointer-glow]:hover .pointer-glow {
+  opacity: 1;
+}
+
+/* Sections rise into place as they scroll into view, where the browser supports it. */
+@supports (animation-timeline: view()) {
+  .reveal-on-scroll {
+    animation: fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-anim],
+  .reveal-on-scroll {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+
+  .hover-lift:hover {
+    translate: none;
+  }
+
+  .pointer-glow,
+  .btn-shine::after {
+    display: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

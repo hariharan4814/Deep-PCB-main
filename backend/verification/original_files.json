@@ -1,0 +1,86 @@
+{
+  ".gitignore": {
+    "size": 252,
+    "sha256": "09a3d5e956858aa295d7dc0b19434e918e01e1296a5e401ab6bae0c5d7164e4a"
+  },
+  "LICENSE": {
+    "size": 1067,
+    "sha256": "b16750459e7b95c871541191d545c13b021dfea2ecfb76d7209868143f0f8930"
+  },
+  "README.md": {
+    "size": 8692,
+    "sha256": "68005b5e2cfa28fcad5edd546ecd5522696b3611ffc3919950c4a9398f87d42f"
+  },
+  "requirements.txt": {
+    "size": 117,
+    "sha256": "ce197432bdff38b3a2c83ddc2a28957147dc26332b577f75f67f7336ad3db342"
+  },
+  ".vscode/settings.json": {
+    "size": 211,
+    "sha256": "00a67fa48ab79b55b02647e8624902e1c1e6b85d549204e33291e3753d5a13fd"
+  },
+  "app/streamlit_app.py": {
+    "size": 24683,
+    "sha256": "afb4b401059c0a80310ea6bcaec8152661cce1e47a1465efe6b17947d79812c3"
+  },
+  "models/pcb_yolov8_detector.keras": {
+    "size": 41886442,
+    "sha256": "71caf40688e0b57f61aa563ad3e83d5a8c7ed03f14fc442cd98c7f75a42c8046"
+  },
+  "scripts/convert_deeppcb_to_coco.py": {
+    "size": 3732,
+    "sha256": "752450b6b600a5be62f4944056220c3d23ebab72b8ed8b318c735634820d127e"
+  },
+  "scripts/convert_deeppcb_to_yolo.py": {
+    "size": 3428,
+    "sha256": "99d83eb8089abaa0623b4810e59d7d8730d9e0c219aa79f1191012576c65b687"
+  },
+  "scripts/dataset_config.py": {
+    "size": 363,
+    "sha256": "57b10bc84cffa8e0d22a2cf7839daeaae0f0090501d25bf0485a00ff4b34a771"
+  },
+  "scripts/remove_missing_label_images.py": {
+    "size": 1540,
+    "sha256": "74b8f0b44c1586771f13c36a5a676214ac5198d8c51f3158e8dca9f18bc4e744"
+  },
+  "scripts/scan_dataset.py": {
+    "size": 2664,
+    "sha256": "f66901d6b111aef6d8795ec8d6fede75e7733483e645be9b2b1e4a9232f5ff18"
+  },
+  "scripts/split_dataset.py": {
+    "size": 2713,
+    "sha256": "a650ddc8aa03165196a7434e705fc7d1948f74c8fcff7ba369ffac8fb85cb858"
+  },
+  "scripts/train.py": {
+    "size": 8307,
+    "sha256": "a083a26a7e5e2921cf859a77722606d0125baaa98d838f70687a38a70d8c5ba0"
+  },
+  "scripts/train_yolo.py": {
+    "size": 2003,
+    "sha256": "c36a6fce267c051806fa6acc98491cbeaa46e653372267b7fc2126338f1a4700"
+  },
+  "scripts/visualize_labels.py": {
+    "size": 1959,
+    "sha256": "77d9a9ff0a59d5683acff6d936aca8ba13a781d4cd0c31abe10172ea556b9445"
+  },
+  "docs/images/confusion_matrix_normalized.png": {
+    "size": 188264,
+    "sha256": "881b62fec936108501a71e119d1f6ad4917377c16e152b262b3d3b5f74604d2b"
+  },
+  "docs/images/dataset_labels.jpg": {
+    "size": 151553,
+    "sha256": "495ff9e9c0349091ee42e0430d96022ee334d703383049f0f2d66a0a4361abe6"
+  },
+  "docs/images/precision_recall_curve.png": {
+    "size": 144616,
+    "sha256": "0e685e1682b8eb6ed78ef6cead2c06107447f1f3893e25da1803a963a144b96f"
+  },
+  "docs/images/training_results.png": {
+    "size": 285776,
+    "sha256": "83f5209002cae00a453d583de0ca911505f3b5a9a80532af8e1a3cf34ec706ff"
+  },
+  "docs/images/validation_predictions.jpg": {
+    "size": 86516,
+    "sha256": "d773aec67d7aa2e8c558dc64df48d97eedb5b7cecdd7e2892b0b4d2ce4dda416"
+  }
+}

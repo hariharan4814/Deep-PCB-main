@@ -1,0 +1,5 @@
+Loaded YOLOV8Detector in 2.167 seconds
+2026-12-06 08:51:44.360726: E tensorflow/core/util/util.cc:131] oneDNN supports DT_INT64 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+20085291_test.jpg detections 8 labels 9 same-class matches @0.5 8 seconds 6.27
+20085292_test.jpg detections 7 labels 7 same-class matches @0.5 7 seconds 0.902
+20085293_test.jpg detections 7 labels 7 same-class matches @0.5 7 seconds 0.809

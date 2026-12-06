@@ -1,0 +1,6 @@
+{% load static %}<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB Quality Inspection</title><link rel="stylesheet" href="{% static 'demo.css' %}"></head>
+<body><header><div><a href="/" class="brand">PCB Quality Inspection</a><small>MSc Computer Science · AI-based defect detection</small></div><nav>
+{% if user.is_authenticated %}<span>{{ user.username }}</span><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button>Log out</button></form>{% else %}<a href="{% url 'login' %}">Reviewer login</a>{% endif %}
+</nav></header><main>{% block content %}{% endblock %}</main>{% block scripts %}{% endblock %}</body></html>
